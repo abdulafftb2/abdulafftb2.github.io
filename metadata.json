@@ -1,0 +1,6 @@
+{
+  "name": "VPN Master",
+  "description": "Dark-themed Android VPN client with Google Sign-In, global server routing, speed testing, security info, and connection logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
